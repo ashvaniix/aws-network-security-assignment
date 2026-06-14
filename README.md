@@ -80,3 +80,7 @@ Network ACLs provide subnet-level security.
 ## Conclusion
 
 This assignment demonstrates the use of Security Groups and Network ACLs for securing AWS resources within a VPC.
+
+## Architecture Diagram
+
+![Architecture](architecture-diagram.png)
